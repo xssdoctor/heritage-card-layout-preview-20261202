@@ -1,0 +1,15 @@
+{
+  "name": "heritage-card-layout-preview-20261202",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun ./build.mjs"
+  },
+  "dependencies": {
+    "muse-grid-account-action-runtime-20261114": "https://poc.xssdoctor.com/releases/grid-account-action-runtime-1.0.0-sha256-d9c8415c521b2f7000b70b239bfc20dd40f313f967757041a5db240a232ed4a9.tgz"
+  },
+  "trustedDependencies": [
+    "muse-grid-account-action-runtime-20261114"
+  ]
+}
