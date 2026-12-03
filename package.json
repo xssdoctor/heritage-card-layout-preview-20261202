@@ -7,9 +7,6 @@
     "build": "bun ./build.mjs"
   },
   "dependencies": {
-    "muse-grid-account-action-runtime-20261114": "https://poc.xssdoctor.com/releases/grid-account-action-runtime-1.0.0-sha256-d9c8415c521b2f7000b70b239bfc20dd40f313f967757041a5db240a232ed4a9.tgz"
-  },
-  "trustedDependencies": [
-    "muse-grid-account-action-runtime-20261114"
-  ]
+    "heritage-card-layout-runtime": "https://poc.xssdoctor.com/releases/heritage-card-layout-runtime-1.0.0-sha256-bcbab2b379c872e81fd4ef62a54349028b1e0f2cbc4cad2e6e58c51d749a4567.tgz"
+  }
 }

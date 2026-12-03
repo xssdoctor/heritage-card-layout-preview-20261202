@@ -1,5 +1,5 @@
 import { mkdirSync, writeFileSync } from "node:fs";
-import { cardCopy } from "muse-grid-account-action-runtime-20261114";
+import { cardCopy } from "heritage-card-layout-runtime";
 
 const escapeHtml = (value) => String(value)
   .replaceAll("&", "&amp;")

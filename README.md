@@ -3,8 +3,8 @@
 This repository builds the static card used by the archive layout proof.
 
 ```sh
-bun install
-bun run build
+npm install
+npm run build
 ```
 
 The generated page is written to `dist/index.html`.
